@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Selma Demir — Ana sayfa"},{"path":"/blog","title":"Yazılar"},{"path":"/blog/:slug","title":"Blog yazısı"},{"path":"/etkinlikler","title":"Etkinlikler"},{"path":"/etkinlikler/:slug","title":"Etkinlik ayrıntısı"},{"path":"/iletisim","title":"İletişim"},{"path":"/moto","title":"Yönetim paneli"}]}
